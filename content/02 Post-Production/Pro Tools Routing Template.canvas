@@ -7,7 +7,7 @@
       "x": 0,
       "y": 0,
       "width": 320,
-      "height": 150
+      "height": 170
     },
     {
       "id": "hdr-vcas",
@@ -16,7 +16,7 @@
       "x": 400,
       "y": 0,
       "width": 320,
-      "height": 150
+      "height": 170
     },
     {
       "id": "hdr-fx-channels",
@@ -25,7 +25,7 @@
       "x": 800,
       "y": 0,
       "width": 320,
-      "height": 150
+      "height": 170
     },
     {
       "id": "hdr-group-buses",
@@ -34,7 +34,7 @@
       "x": 1220,
       "y": 0,
       "width": 320,
-      "height": 150
+      "height": 170
     },
     {
       "id": "hdr-prints",
@@ -43,7 +43,7 @@
       "x": 1620,
       "y": 0,
       "width": 340,
-      "height": 170
+      "height": 200
     },
     {
       "id": "hdr-sub-master",
@@ -52,7 +52,7 @@
       "x": 2080,
       "y": 0,
       "width": 320,
-      "height": 150
+      "height": 170
     },
     {
       "id": "hdr-print-master",
@@ -61,7 +61,7 @@
       "x": 2540,
       "y": 0,
       "width": 360,
-      "height": 170
+      "height": 200
     },
     {
       "id": "junc-dx-vca",
@@ -364,56 +364,6 @@
       "color": "#9e9e9e"
     },
     {
-      "id": "node-dx-track",
-      "type": "text",
-      "text": "### Dialogue (DX)\nOn-set sound, wild lines, ADR, voiceover, etc.",
-      "x": 0,
-      "y": 225,
-      "width": 280,
-      "height": 150,
-      "color": "#ef5350"
-    },
-    {
-      "id": "node-fol-track",
-      "type": "text",
-      "text": "### Foley (FOL)\nFootsteps, props, cloth, body hits, etc.",
-      "x": 0,
-      "y": 530,
-      "width": 280,
-      "height": 140,
-      "color": "#ffca28"
-    },
-    {
-      "id": "node-sfx-track",
-      "type": "text",
-      "text": "### Sound Effects (SFX)\nHard FX, sound design, etc.",
-      "x": 0,
-      "y": 835,
-      "width": 280,
-      "height": 130,
-      "color": "#66bb6a"
-    },
-    {
-      "id": "node-bg-track",
-      "type": "text",
-      "text": "### Backgrounds (BG)\nAmbient sounds, birds, wind, traffic, walla, etc.",
-      "x": 0,
-      "y": 1130,
-      "width": 280,
-      "height": 140,
-      "color": "#ab47bc"
-    },
-    {
-      "id": "node-mx-track",
-      "type": "text",
-      "text": "### Music (MX)\ninstrument stems",
-      "x": 0,
-      "y": 1435,
-      "width": 280,
-      "height": 130,
-      "color": "#ff7043"
-    },
-    {
       "id": "node-71-speakers",
       "type": "text",
       "text": "### 7.1 Speakers",
@@ -502,6 +452,56 @@
       "width": 365,
       "height": 100,
       "color": "6"
+    },
+    {
+      "id": "node-fol-track",
+      "type": "text",
+      "text": "### Foley (FOL)\nFootsteps, props, cloth, body hits, etc.",
+      "x": 0,
+      "y": 518,
+      "width": 280,
+      "height": 170,
+      "color": "#ffca28"
+    },
+    {
+      "id": "node-sfx-track",
+      "type": "text",
+      "text": "### Sound Effects (SFX)\nHard FX, sound design, etc.",
+      "x": 0,
+      "y": 823,
+      "width": 280,
+      "height": 165,
+      "color": "#66bb6a"
+    },
+    {
+      "id": "node-bg-track",
+      "type": "text",
+      "text": "### Backgrounds (BG)\nAmbient sounds, birds, wind, traffic, walla, etc.",
+      "x": 0,
+      "y": 1118,
+      "width": 280,
+      "height": 170,
+      "color": "#ab47bc"
+    },
+    {
+      "id": "node-mx-track",
+      "type": "text",
+      "text": "### Music (MX)\ninstrument stems",
+      "x": 0,
+      "y": 1423,
+      "width": 280,
+      "height": 165,
+      "color": "#ff7043"
+    },
+    {
+      "id": "node-dx-track",
+      "type": "text",
+      "text": "### Dialogue (DX)\nOn-set sound, wild lines, ADR, voiceover, etc.",
+      "x": 0,
+      "y": 213,
+      "width": 280,
+      "height": 267,
+      "color": "#ef5350"
     }
   ],
   "edges": [
