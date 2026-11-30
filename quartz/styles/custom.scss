@@ -1,1 +1,43 @@
 
+.canvas-node-content {
+  padding: 16px 20px;
+  font-size: 16px;
+  line-height: 1.5;
+
+  > :first-child {
+    margin-top: 0 !important;
+  }
+
+  > :last-child {
+    margin-bottom: 0 !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+    margin-top: 0.85em;
+    margin-bottom: 0.35em;
+  }
+
+  h1 { font-size: 1.802em; }
+  h2 { font-size: 1.602em; }
+  h3 { font-size: 1.424em; }
+  h4 { font-size: 1.266em; }
+  h5 { font-size: 1.125em; }
+  h6 { font-size: 1em; }
+
+  ul, ol {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    padding-left: 1.5em;
+  }
+
+  li {
+    margin-top: 0.075em;
+    margin-bottom: 0.075em;
+  }
+
+  p {
+    margin-top: 0.75em;
+    margin-bottom: 0.75em;
+  }
+}
