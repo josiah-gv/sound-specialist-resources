@@ -3,7 +3,7 @@
     {
       "id": "hdr-audio-tracks",
       "type": "text",
-      "text": "## Audio Tracks\nSource audio goes on these tracks. Here is where you will edit audio clips and do channel specific effects.",
+      "text": "# Audio Tracks\n### Source audio goes on these tracks. Here is where you will edit audio clips and do channel specific effects.",
       "x": 0,
       "y": 0,
       "width": 320,
