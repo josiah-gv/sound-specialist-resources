@@ -1,0 +1,8 @@
+![How do microphones work? Different microphone types and their characteristics explained](https://www.youtube.com/watch?v=ecPUTGDX5cw&list=PLVoIArCMx2rCQEo2a1KYd6cT5sgCBIjph)
+![How Speakers Make Sound](https://www.youtube.com/watch?v=RxdFP31QYAg)
+![A/D Conversion, Sample Rate & Bit Depth for audio explained](https://www.youtube.com/watch?v=-R4SNrdLSEI&list=PLVoIArCMx2rCQEo2a1KYd6cT5sgCBIjph&index=11)
+![Audio signal levels explained: Mic level vs line level vs instrument level](https://www.youtube.com/watch?v=Lxq2T0r3Jy4&list=PLVoIArCMx2rCQEo2a1KYd6cT5sgCBIjph&index=4)
+![How do balanced cables work? Balanced vs unbalanced audio explained](https://www.youtube.com/watch?v=UQPJYWA5Y-o&list=PLVoIArCMx2rCQEo2a1KYd6cT5sgCBIjph&index=3)
+![The Basics of Audio Filters](https://www.youtube.com/watch?v=Zb3itEvPoX8&list=PLVoIArCMx2rCQEo2a1KYd6cT5sgCBIjph&index=5)
+![Compressors for Noobs: What is a compressor? How does a compressor work?](https://www.youtube.com/watch?v=8PaSkBW1Gfc&list=PLVoIArCMx2rCQEo2a1KYd6cT5sgCBIjph&index=6)
+![How Does Patchbay Normalling Work? With Examples](https://www.youtube.com/watch?v=7iZR59N5ao4)
